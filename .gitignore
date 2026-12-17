@@ -81,3 +81,5 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+# Personal Claude Code notes (not shared)
+CLAUDE.local.md
